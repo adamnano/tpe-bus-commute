@@ -531,3 +531,6 @@ date,strategy,mode,arrive_min,source,arrival_inferred
 2026-12-07,only_0730,5250,531.8,live,0
 2026-12-07,only_0755,5250,566.8,live,1
 2026-12-07,rule,5250,531.8,live,0
+2026-12-17,only_0730,5250,519.3,live,0
+2026-12-17,only_0755,5250,597.5,live,1
+2026-12-17,rule,5250,519.3,live,0
